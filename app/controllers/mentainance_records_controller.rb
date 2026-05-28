@@ -1,0 +1,2 @@
+class MentainanceRecordsController < ApplicationController
+end
